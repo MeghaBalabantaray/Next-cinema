@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/domain/watchlist.ts","./src/repository/mockserver.ts","./src/repository/watchlistrepository.ts","./src/storage/idb.ts","./src/storage/localmeta.ts","./src/ui/app.tsx","./tests/watchlist.spec.ts","./playwright.config.ts"],"version":"5.9.3"}
